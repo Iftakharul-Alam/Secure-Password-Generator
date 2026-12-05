@@ -1,0 +1,30 @@
+Secure Password Generator 
+
+Programming Language: Python 3.10+
+GUI Framework: Tkinter
+Security Module: Python secrets
+External Libraries: None required
+
+Software features
+- Secure password generation: Uses Python's secrets module instead of the standard pseudorandom generator.
+- Custom password length: Generate passwords from 8 to 128 characters.
+- Character selection: Enable or disable uppercase letters, lowercase letters, numbers, and special symbols.
+- Ambiguous character exclusion: Optionally exclude similar-looking characters such as O, 0, I, and l.
+- Password strength indicator: Display estimated strength and entropy.
+- Bulk generation: Generate up to 100 passwords at once.
+- One-click copy: Copy generated passwords to the clipboard.
+- Save to file: Optionally export generated passwords to a text file, with a security warning.
+- Password history: View passwords generated during the current application session.
+- Privacy-first design: No accounts, network requests, or automatic password storage.
+
+
+How to install and run
+1. Download and extract the ZIP file.
+2. Open the extracted folder in VS Code or your terminal.
+3. Run the following command:
+Bash
+python secure_password_generator.py
+
+4. Select the password length, character groups, and quantity.
+5. Click Generate Passwords.
+6. Select generated passwords to copy or export.
